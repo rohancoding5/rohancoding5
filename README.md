@@ -24,16 +24,13 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" width="44" alt="Figma"> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" width="44" alt="Postman"> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="44" alt="Git"> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" width="44" alt="GitHub"> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" width="44" alt="VS Code">
 
 ## What I'm good at
 
-| | |
-|:--|:--|
-| **Building products** | Taking an idea from nothing to something people can use |
-| **AI tooling** | Agent safety, context and orchestration |
-| **Web apps** | Front ends, back ends and the APIs between them |
-| **Databases** | Modeling the data before the first screen |
-| **Clean code** | Simple, readable and easy to change |
-| **Learning fast** | Picking up a new tool by building with it |
+- **Building products**: Taking an idea from nothing to something people can use
+- **AI tooling**: Agent safety, context and orchestration
+- **Web apps**: Front ends, back ends and the APIs between them
+- **Databases**: Modeling the data before the first screen
+- **Clean code**: Simple, readable and easy to change
+- **Learning fast**: Picking up a new tool by building with it
